@@ -293,7 +293,7 @@ Coming Soon
 👨‍💻 Author
 ------------------
 
-Harsh Faye
+Bipin Faye
 
 GitHub: BipinFaye
 
